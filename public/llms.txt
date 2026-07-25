@@ -7,41 +7,41 @@
 ## Pages
 
 ### בית
-https://hodaya-cosmetics-91bb6cd3.zappy5.app
+https://example.com
 מומחית מוסמכת לטיפולי פנים משקמי מחסום עור. החזירי לעורך את החיוניות והברק עם שיטה קלינית מדעית שמחזקת את ההגנה הטבעית. הזמיני תור עוד היום!
 
 ### טיפולים
-https://hodaya-cosmetics-91bb6cd3.zappy5.app/treatments
+https://example.com/treatments
 מגוון טיפולי פנים מותאמים אישית המתמקדים בשיקום מחסום העור. מטיפול בסיסי ועד מתקדם, כל פרוטוקול מגובה מדעית להחזרת האיזון והחיוניות. קבעי פגישה עכשיו!
 
 ### אודות
-https://hodaya-cosmetics-91bb6cd3.zappy5.app/about
+https://example.com/about
 הכירי את הודיה, מומחית מוסמכת עם גישה מרפאת ואישית. המשלבת ידע קליני עם ליווי תומך לשיקום מחסום העור שלך מבפנים. בואי לגלות את הסיפור המלא.
 
 ### מדריך מחסום העור
-https://hodaya-cosmetics-91bb6cd3.zappy5.app/skin-barrier-guide
+https://example.com/skin-barrier-guide
 כל מה שצריך לדעת על שיקום וחיזוק מחסום העור במדריך מקיף אחד. טיפים, מרכיבים פעילים ושגרות טיפול שיחזירו לעור את החוסן והזוהר. הורידי עכשיו והתחילי לרפא!
 
 ### צור קשר
-https://hodaya-cosmetics-91bb6cd3.zappy5.app/contact
+https://example.com/contact
 מוכנה להתחיל במסע לשיקום מחסום העור? מלאי את הפרטים ונחזור אליך עם ייעוץ מותאם אישית. הדרך לעור בריא ומאוזן מתחילה כאן. צרי קשר עכשיו!
 
 ### תודה רבה - ההודעה התקבלה | Hodaya cosmetics
-https://hodaya-cosmetics-91bb6cd3.zappy5.app/thank-you
+https://example.com/thank-you
 תודה שפנית ל-Hodaya cosmetics. פנייתך התקבלה בהצלחה ונחזור אליך בהקדם. מומחים במוצרי disaar beauty skincare.
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://hodaya-cosmetics-91bb6cd3.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://hodaya-cosmetics-91bb6cd3.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://hodaya-cosmetics-91bb6cd3.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -51,8 +51,8 @@ Information about WCAG compliance and accessibility features.
 - (No contact details configured yet.)
 
 ### Contact form
-- URL: https://hodaya-cosmetics-91bb6cd3.zappy5.app/contact
-- Endpoint: https://hodaya-cosmetics-91bb6cd3.zappy5.app/api/email/contact-form
+- URL: https://example.com/contact
+- Endpoint: https://example.com/api/email/contact-form
 - Method: POST
 - Content-Type: application/json
 - Fields:
@@ -85,6 +85,6 @@ Beauty & Skincare
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://hodaya-cosmetics-91bb6cd3.zappy5.app/sitemap.xml
-- Robots: https://hodaya-cosmetics-91bb6cd3.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://hodaya-cosmetics-91bb6cd3.zappy5.app/llms-full.txt
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt

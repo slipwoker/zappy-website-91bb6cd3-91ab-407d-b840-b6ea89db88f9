@@ -2,13 +2,13 @@
 
 A certified facial treatment specialist with a core expertise in skin barrier rehabilitation. The brand centers around professional, science-backed skincare, focusing on restoring and strengthening the skin's natural protective barrier. The practice carries a clinical yet nurturing identity, blending professional credibility with a personalized, healing-oriented approach to skincare.
 
-Source: https://hodaya-cosmetics-91bb6cd3.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלי את סוד הזוהר הטבעי — Hodaya cosmetics
 
-URL: https://hodaya-cosmetics-91bb6cd3.zappy5.app
+URL: https://example.com
 Description: מומחית מוסמכת לטיפולי פנים משקמי מחסום עור. החזירי לעורך את החיוניות והברק עם שיטה קלינית מדעית שמחזקת את ההגנה הטבעית. הזמיני תור עוד היום!
 
 גלי את סוד הזוהר הטבעי — Hodaya cosmetics
@@ -437,7 +437,7 @@ Description: מומחית מוסמכת לטיפולי פנים משקמי מחס
 
 ## טיפולים מדויקים לעור חזק וקורן — Hodaya cosmetics
 
-URL: https://hodaya-cosmetics-91bb6cd3.zappy5.app/treatments
+URL: https://example.com/treatments
 Description: מגוון טיפולי פנים מותאמים אישית המתמקדים בשיקום מחסום העור. מטיפול בסיסי ועד מתקדם, כל פרוטוקול מגובה מדעית להחזרת האיזון והחיוניות. קבעי פגישה עכשיו!
 
 טיפולים מדויקים לעור חזק וקורן — Hodaya cosmetics
@@ -861,7 +861,7 @@ Description: מגוון טיפולי פנים מותאמים אישית המתמ
 
 ## הפילוסופיה שמאחורי עור בריא — Hodaya cosmetics
 
-URL: https://hodaya-cosmetics-91bb6cd3.zappy5.app/about
+URL: https://example.com/about
 Description: הכירי את הודיה, מומחית מוסמכת עם גישה מרפאת ואישית. המשלבת ידע קליני עם ליווי תומך לשיקום מחסום העור שלך מבפנים. בואי לגלות את הסיפור המלא.
 
 הפילוסופיה שמאחורי עור בריא — Hodaya cosmetics
@@ -1224,7 +1224,7 @@ Description: הכירי את הודיה, מומחית מוסמכת עם גישה
 
 ## המדריך המלא לחומת ההגנה של עורך — Hodaya cosmetics
 
-URL: https://hodaya-cosmetics-91bb6cd3.zappy5.app/skin-barrier-guide
+URL: https://example.com/skin-barrier-guide
 Description: כל מה שצריך לדעת על שיקום וחיזוק מחסום העור במדריך מקיף אחד. טיפים, מרכיבים פעילים ושגרות טיפול שיחזירו לעור את החוסן והזוהר. הורידי עכשיו והתחילי לרפא!
 
 המדריך המלא לחומת ההגנה של עורך — Hodaya cosmetics
@@ -1697,7 +1697,7 @@ Description: כל מה שצריך לדעת על שיקום וחיזוק מחסו
 
 ## הצעד הראשון לעור החלומות שלך — Hodaya cosmetics
 
-URL: https://hodaya-cosmetics-91bb6cd3.zappy5.app/contact
+URL: https://example.com/contact
 Description: מוכנה להתחיל במסע לשיקום מחסום העור? מלאי את הפרטים ונחזור אליך עם ייעוץ מותאם אישית. הדרך לעור בריא ומאוזן מתחילה כאן. צרי קשר עכשיו!
 
 הצעד הראשון לעור החלומות שלך — Hodaya cosmetics
@@ -2050,7 +2050,7 @@ Description: מוכנה להתחיל במסע לשיקום מחסום העור? 
 
 ## מדיניות פרטיות
 
-URL: https://hodaya-cosmetics-91bb6cd3.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -2309,7 +2309,7 @@ Hodaya cosmetics ("החברה", "אנו", "שלנו") מחויבת להגן על
 
 ## הצהרת נגישות
 
-URL: https://hodaya-cosmetics-91bb6cd3.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -2577,7 +2577,7 @@ Hodaya cosmetics מחויבת להנגיש את השירותים לכלל הצי
 
 ## תנאי שימוש
 
-URL: https://hodaya-cosmetics-91bb6cd3.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -2864,7 +2864,7 @@ Hodaya cosmetics מספקת Beauty & Skincare דרך האתר. השירותים 
 
 ## תודה רבה - ההודעה התקבלה | Hodaya cosmetics
 
-URL: https://hodaya-cosmetics-91bb6cd3.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תודה שפנית ל-Hodaya cosmetics. פנייתך התקבלה בהצלחה ונחזור אליך בהקדם. מומחים במוצרי disaar beauty skincare.
 
 תודה רבה - ההודעה התקבלה | Hodaya cosmetics
